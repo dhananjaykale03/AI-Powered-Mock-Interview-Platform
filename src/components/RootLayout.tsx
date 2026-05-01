@@ -35,7 +35,7 @@ const RootLayout = () => {
         <footer className={`py-4 px-6 text-center text-xs text-muted-foreground border-t border-border/30 ${
           isMobile ? "" : ""
         }`}>
-          © {new Date().getFullYear()} Laksh AI — Your AI Interview Coach
+          © {new Date().getFullYear()} Laksh AI — AI Powered Mock Interview Platform
         </footer>
       </main>
     </div>
